@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TUMBLEYARD — Build it. Break it. A physics sandbox game.</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <span class="logo">TUMBLEYARD</span>
+      <span class="tagline">Build it. Break it.</span>
+    </div>
+    <div class="stats">
+      <span class="stat">SCORE <b id="score">0</b><span id="score-pop"></span></span>
+      <span class="stat" id="part-count">0 parts</span>
+      <span class="stat" id="built-count">0 placed</span>
+      <span class="stat" id="fps">— fps</span>
+    </div>
+    <div class="actions">
+      <button id="btn-pause" type="button">⏸ Pause</button>
+      <button id="btn-mute" type="button">🔊 Sound</button>
+      <button id="btn-clear" type="button">Clear built</button>
+      <button id="btn-reset" type="button">Reset</button>
+    </div>
+  </header>
+
+  <div id="stage">
+    <canvas id="game-canvas" width="1280" height="720"></canvas>
+    <aside id="challenge-card">
+      <div class="cc-head">CHALLENGES</div>
+      <div id="challenge-list"></div>
+      <div class="cc-current">
+        <div id="challenge-title">Bridge the Gap</div>
+        <div id="challenge-goal"></div>
+        <div class="cc-bar"><div id="challenge-bar"></div></div>
+        <div id="challenge-progress"></div>
+      </div>
+      <div id="challenge-done"></div>
+    </aside>
+  </div>
+
+  <div id="toolbar"></div>
+  <div id="hintbar"><span id="selected-part"></span><span id="hintbar-tools"></span><span class="keys">Keys: 1–9 parts · G grab · X erase · P pin · Space pause · C clear · M mute</span></div>
+  <footer id="foot">TUMBLEYARD — an original physics sandbox. Runs fully offline from these files. Mouse to build, keyboard to switch tools. Beams snap when strained — triangles hold, steel holds more.</footer>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
